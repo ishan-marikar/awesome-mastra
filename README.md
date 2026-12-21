@@ -206,6 +206,7 @@ Official templates from the Mastra team, each a standalone repository you can cl
 - [Bright Data](https://mastra.ai/integrations/tools/brightdata) - Large-scale web data collection.
 - [MCP Agent Proxy](https://github.com/mashh-lab/mcp-agent-proxy) - Expose local and remote agents as MCP tools.
 - [Apify MCP Agent](https://github.com/apify/actor-mastra-mcp-agent) - Mastra agent that calls Apify Actors over MCP.
+- [Seedance ToolProvider](https://github.com/AceDataCloud/SeedanceMastra) - Adds metered Seedance generation and task lookup to Mastra agents through a typed ToolProvider.
 
 ## Channels
 
